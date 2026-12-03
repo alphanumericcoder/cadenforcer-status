@@ -3,7 +3,7 @@
     "serial":  1,
     "issuedAt":  "2026-12-02T02:26:55Z",
     "validUntil":  "2027-12-31T00:00:00Z",
-    "revoked":  false,
+    "revoked":  true,
     "minAppVersion":  "0.6.0",
     "message":  "CAD Enforcer is switched off. Please contact the Tool Owner.",
     "contact":  "Benjamin Lovis"
